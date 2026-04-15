@@ -107,6 +107,7 @@
   "overrides": {
     "react-infinite-scroller": {
       "react": "$react"
-    }
+    },
+    "fast-xml-parser": "5.5.7"
   }
 }
